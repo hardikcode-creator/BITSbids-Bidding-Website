@@ -21,4 +21,4 @@ BITSbids is a full-stack web application for online auctions, built with **Java 
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/your-username/BITSbids.git
+git clone (https://github.com/hardikcode-creator/BITSbids-Bidding-Website/)
